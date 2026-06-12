@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Clases</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="pagina-docente">
+
+<div class="contenedor-docente">
+
+    <div class="encabezado-docente">
+        <h1>📚 Sistema Generador de Horarios</h1>
+        <p>Universidad - Registro de Clases</p>
+    </div>
+
+    <a href="index.html" class="volver">
+        ← Volver al Inicio
+    </a>
+
+    <div class="formulario">
+
+        <h2>Información de la Materia</h2>
+
+        <label>Carrera</label>
+        <select id="carrera" onchange="actualizarMaterias()">
+            <option value="">Selecciona una carrera</option>
+
+            <option value="Ingeniería en Sistemas Computacionales">
+                Ingeniería en Sistemas Computacionales
+            </option>
+
+            <option value="Licenciatura en Administración">
+                Licenciatura en Administración
+            </option>
+        </select>
+
+        <label>Grupo</label>
+        <input
+            type="text"
+            id="grupo"
+            placeholder="Ejemplo: 02SC181">
+
+        <label>Nombre del Docente</label>
+        <input
+            type="text"
+            id="docente"
+            placeholder="Nombre completo">
+
+        <label>Materia</label>
+        <select id="materia">
+            <option value="">Selecciona una materia</option>
+        </select>
+
+        <label>Horas Semanales</label>
+        <select id="horas">
+            <option value="">Selecciona horas</option>
+            <option value="4">4 Horas</option>
+            <option value="5">5 Horas</option>
+            <option value="6">6 Horas</option>
+        </select>
+
+        <button
+            class="btn-registrar"
+            onclick="registrarClase()">
+            Registrar Clase
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

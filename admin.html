@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Administrador - Horarios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body onload="cargarAdmin()">
+
+<div class="contenedor">
+
+    <h1>Panel Administrador</h1>
+    <a href="index.html" class="volver">Volver al inicio</a>
+
+    <div class="tarjetas">
+        <div class="tarjeta">
+            <h3>Docentes</h3>
+            <p id="totalDocentes">0</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Grupos</h3>
+            <p id="totalGrupos">0</p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Clases</h3>
+            <p id="totalClases">0</p>
+        </div>
+    </div>
+
+    <div class="formulario">
+        <h2>Buscar horario</h2>
+
+        <label>Carrera:</label>
+        <select id="filtroCarrera">
+            <option value="">Selecciona una carrera</option>
+            <option value="Ingeniería en Sistemas Computacionales">Ingeniería en Sistemas Computacionales</option>
+            <option value="Licenciatura en Administración">Licenciatura en Administración</option>
+        </select>
+
+        <label>Grupo:</label>
+        <input type="text" id="filtroGrupo" placeholder="Ejemplo: 02SC181">
+
+        <button onclick="mostrarHorario()">Mostrar horario</button>
+        <button class="btn-verde" onclick="window.print()">Imprimir horario</button>
+        <button class="btn-rojo" onclick="limpiarTodo()">Limpiar sistema</button>
+    </div>
+
+    <h2 id="tituloHorario">Horario Generado</h2>
+
+    <table id="horario">
+        <tr>
+            <th>Hora</th>
+            <th>Lunes</th>
+            <th>Martes</th>
+            <th>Miércoles</th>
+            <th>Jueves</th>
+            <th>Viernes</th>
+        </tr>
+
+        <tr><td class="hora">7:00 - 8:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">8:00 - 9:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">9:00 - 10:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">10:00 - 11:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">11:00 - 12:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">12:00 - 13:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">13:00 - 14:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">14:00 - 15:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">15:00 - 16:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">16:00 - 17:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td class="hora">17:00 - 18:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+
+    <h2>Registros guardados</h2>
+
+    <table id="tablaRegistros">
+        <tr>
+            <th>Carrera</th>
+            <th>Grupo</th>
+            <th>Docente</th>
+            <th>Materia</th>
+            <th>Día</th>
+            <th>Horario</th>
+            <th>Acción</th>
+        </tr>
+    </table>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

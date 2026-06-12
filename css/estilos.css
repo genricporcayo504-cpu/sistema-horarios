@@ -1,0 +1,473 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+.inicio {
+    max-width: 500px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+.boton {
+    display: block;
+    background: #2c7be5;
+    color: white;
+    padding: 15px;
+    margin: 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.boton-admin {
+    background: #198754;
+}
+
+.contenedor {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.formulario {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 8px gray;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #2c7be5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.btn-verde {
+    background: #198754;
+}
+
+.btn-rojo {
+    background: #dc3545;
+}
+
+.volver {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #2c7be5;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 6px;
+    text-align: center;
+    font-size: 12px;
+}
+
+th {
+    background: #333;
+    color: white;
+}
+
+.hora {
+    background: #eeeeee;
+    font-weight: bold;
+}
+
+.ocupado {
+    background: #d9ead3;
+    font-weight: bold;
+}
+
+small {
+    font-weight: normal;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tarjeta {
+    background: white;
+    width: 200px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px gray;
+}
+
+.tarjeta p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2c7be5;
+}
+
+/* DISEÑO DEL INICIO */
+.pagina-inicio {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-inicio {
+    width: 480px;
+    background: white;
+    padding: 45px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+
+.icono-inicio {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.card-inicio h1 {
+    font-size: 30px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.card-inicio h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.card-inicio p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.btn-inicio {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 16px;
+    margin-top: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btn-inicio.docente {
+    background: #2563eb;
+}
+
+.btn-inicio.admin {
+    background: #16a34a;
+}
+
+.btn-inicio:hover {
+    transform: scale(1.03);
+    transition: 0.2s;
+}
+
+/* IMPRESIÓN EN UNA SOLA HOJA */
+@media print {
+
+    @page {
+        size: landscape;
+        margin: 4mm;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+        background: white;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    #tituloHorario,
+    #tituloHorario *,
+    #horario,
+    #horario * {
+        visibility: visible;
+    }
+
+    #tituloHorario {
+        position: fixed;
+        top: 2mm;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0;
+        padding: 0;
+    }
+
+    #horario {
+        position: fixed;
+        top: 14mm;
+        left: 0;
+        width: 100%;
+        height: auto;
+        border-collapse: collapse;
+        table-layout: fixed;
+    }
+
+    #horario th {
+        font-size: 10px;
+        padding: 3px;
+        height: 18px;
+    }
+
+    #horario td {
+        font-size: 10px;
+        padding: 3px;
+        height: 52px;
+        line-height: 1;
+        vertical-align: middle;
+    }
+
+    #horario strong {
+        font-size: 9px;
+    }
+
+    #horario small {
+        font-size: 7px;
+    }
+
+    .hora {
+        font-size: 9px;
+        font-weight: bold;
+    }
+
+    .ocupado {
+        background: #d9ead3 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .formulario,
+    .tarjetas,
+    #tablaRegistros,
+    .volver,
+    button,
+    h1,
+    h2:not(#tituloHorario) {
+        display: none !important;
+    }
+   /* ===========================
+PÁGINA DOCENTE MODERNA
+=========================== */
+
+.pagina-docente{
+min-height:100vh;
+background:linear-gradient(135deg,#0f172a,#1e40af);
+padding:40px 20px;
+}
+
+.contenedor-docente{
+max-width:700px;
+margin:auto;
+}
+
+.encabezado-docente{
+text-align:center;
+margin-bottom:25px;
+color:white;
+}
+
+.encabezado-docente h1{
+font-size:42px;
+margin-bottom:10px;
+color:white;
+}
+
+.encabezado-docente p{
+color:#cbd5e1;
+font-size:18px;
+}
+
+.volver{
+display:inline-block;
+color:white;
+text-decoration:none;
+margin-bottom:20px;
+font-weight:bold;
+}
+
+.volver:hover{
+text-decoration:underline;
+}
+
+.formulario{
+background:white;
+border-radius:25px;
+padding:40px;
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.formulario h2{
+text-align:center;
+color:#0f172a;
+margin-bottom:25px;
+}
+
+.formulario label{
+display:block;
+margin-top:15px;
+margin-bottom:6px;
+font-weight:bold;
+color:#334155;
+}
+
+.formulario input,
+.formulario select{
+width:100%;
+padding:14px;
+border:1px solid #cbd5e1;
+border-radius:12px;
+font-size:15px;
+transition:.3s;
+}
+
+.formulario input:focus,
+.formulario select:focus{
+outline:none;
+border-color:#2563eb;
+box-shadow:0 0 10px rgba(37,99,235,.25);
+}
+
+.btn-registrar{
+width:100%;
+margin-top:25px;
+padding:16px;
+border:none;
+border-radius:12px;
+background:#2563eb;
+color:white;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn-registrar:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+/* DISEÑO RESPONSIVO PARA CELULAR */
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .card-inicio,
+    .inicio-card {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .card-inicio h1,
+    .inicio-card h1 {
+        font-size: 24px;
+    }
+
+    .contenedor,
+    .contenedor-docente {
+        width: 100%;
+        margin: 0;
+    }
+
+    .formulario {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    input,
+    select,
+    button {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 90%;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th,
+    td {
+        font-size: 10px;
+        padding: 4px;
+    }
+
+    #horario {
+        min-width: 800px;
+    }
+
+    .pagina-docente {
+        padding: 20px 10px;
+    }
+
+    .encabezado-docente h1 {
+        font-size: 26px;
+    }
+
+    .encabezado-docente p {
+        font-size: 14px;
+    }
+}
+
+}
